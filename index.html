@@ -337,7 +337,7 @@ footer .big a:hover{border-color:var(--hot)}
 @media (prefers-reduced-motion:reduce){.ic .sig,.ic .bl{animation:none !important}}
 
 /* ---------- environment: aurora + cursor grid ---------- */
-.aurora{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.aurora{position:fixed;inset:0 0 -12vh 0;z-index:0;overflow:hidden;pointer-events:none} /* 12vh taller than the screen: the parallax below lifts it up to 9vh, so its clipped bottom edge never shows */
 .aurora i{position:absolute;border-radius:50%;filter:blur(90px);will-change:transform}
 .aurora .b1{width:62vw;height:62vw;left:-18vw;top:-22vw;background:var(--acc);opacity:.2;animation:d1 28s ease-in-out infinite alternate}
 .aurora .b2{width:52vw;height:52vw;right:-14vw;top:18vh;background:var(--acc2);opacity:.22;animation:d2 34s ease-in-out infinite alternate}
